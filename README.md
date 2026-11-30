@@ -54,6 +54,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/GaurangNauriyal/DSA-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1748-sum-of-unique-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/1748-sum-of-unique-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/GaurangNauriyal/DSA-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -143,6 +144,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/GaurangNauriyal/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [0888-fair-candy-swap](https://github.com/GaurangNauriyal/DSA-/tree/master/0888-fair-candy-swap) |
 | [1748-sum-of-unique-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/1748-sum-of-unique-elements) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/GaurangNauriyal/DSA-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/GaurangNauriyal/DSA-/tree/master/3483-unique-3-digit-even-numbers) |
 ## Linked List
@@ -534,6 +536,7 @@
 | [0169-majority-element](https://github.com/GaurangNauriyal/DSA-/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/GaurangNauriyal/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/1748-sum-of-unique-elements) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2341-maximum-number-of-pairs-in-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
