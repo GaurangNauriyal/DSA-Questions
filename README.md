@@ -218,6 +218,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/GaurangNauriyal/DSA-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2315-count-asterisks](https://github.com/GaurangNauriyal/DSA-/tree/master/2315-count-asterisks) |
 | [3498-reverse-degree-of-a-string](https://github.com/GaurangNauriyal/DSA-/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/GaurangNauriyal/DSA-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -296,6 +297,7 @@
 | [1471-the-k-strongest-values-in-an-array](https://github.com/GaurangNauriyal/DSA-/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/GaurangNauriyal/DSA-/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/GaurangNauriyal/DSA-/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/GaurangNauriyal/DSA-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Manacher
 |  |
 | ------- |
