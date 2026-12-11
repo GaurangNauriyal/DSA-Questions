@@ -87,6 +87,7 @@
 | [0227-basic-calculator-ii](https://github.com/GaurangNauriyal/DSA-/tree/master/0227-basic-calculator-ii) |
 | [0263-ugly-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0268-missing-number) |
+| [0326-power-of-three](https://github.com/GaurangNauriyal/DSA-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/GaurangNauriyal/DSA-/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/GaurangNauriyal/DSA-/tree/master/0367-valid-perfect-square) |
 | [0396-rotate-function](https://github.com/GaurangNauriyal/DSA-/tree/master/0396-rotate-function) |
@@ -190,6 +191,7 @@
 | [0206-reverse-linked-list](https://github.com/GaurangNauriyal/DSA-/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/GaurangNauriyal/DSA-/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/GaurangNauriyal/DSA-/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/GaurangNauriyal/DSA-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/GaurangNauriyal/DSA-/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/GaurangNauriyal/DSA-/tree/master/3483-unique-3-digit-even-numbers) |
