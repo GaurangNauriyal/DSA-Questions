@@ -459,6 +459,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/GaurangNauriyal/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/GaurangNauriyal/DSA-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/GaurangNauriyal/DSA-/tree/master/0450-delete-node-in-a-bst) |
+| [0617-merge-two-binary-trees](https://github.com/GaurangNauriyal/DSA-/tree/master/0617-merge-two-binary-trees) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/GaurangNauriyal/DSA-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/GaurangNauriyal/DSA-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Depth-First Search
@@ -474,6 +475,7 @@
 | [0112-path-sum](https://github.com/GaurangNauriyal/DSA-/tree/master/0112-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/GaurangNauriyal/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/GaurangNauriyal/DSA-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0617-merge-two-binary-trees](https://github.com/GaurangNauriyal/DSA-/tree/master/0617-merge-two-binary-trees) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/GaurangNauriyal/DSA-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Breadth-First Search
 |  |
@@ -484,6 +486,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/GaurangNauriyal/DSA-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/GaurangNauriyal/DSA-/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/GaurangNauriyal/DSA-/tree/master/0112-path-sum) |
+| [0617-merge-two-binary-trees](https://github.com/GaurangNauriyal/DSA-/tree/master/0617-merge-two-binary-trees) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/GaurangNauriyal/DSA-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Tree
 |  |
@@ -502,6 +505,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/GaurangNauriyal/DSA-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/GaurangNauriyal/DSA-/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/GaurangNauriyal/DSA-/tree/master/0450-delete-node-in-a-bst) |
+| [0617-merge-two-binary-trees](https://github.com/GaurangNauriyal/DSA-/tree/master/0617-merge-two-binary-trees) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/GaurangNauriyal/DSA-/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/GaurangNauriyal/DSA-/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Interactive
