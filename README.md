@@ -227,6 +227,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/GaurangNauriyal/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/GaurangNauriyal/DSA-/tree/master/0459-repeated-substring-pattern) |
 | [0541-reverse-string-ii](https://github.com/GaurangNauriyal/DSA-/tree/master/0541-reverse-string-ii) |
+| [0551-student-attendance-record-i](https://github.com/GaurangNauriyal/DSA-/tree/master/0551-student-attendance-record-i) |
 | [0678-valid-parenthesis-string](https://github.com/GaurangNauriyal/DSA-/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/GaurangNauriyal/DSA-/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/GaurangNauriyal/DSA-/tree/master/1021-remove-outermost-parentheses) |
