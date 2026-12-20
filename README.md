@@ -88,6 +88,7 @@
 | [0204-count-primes](https://github.com/GaurangNauriyal/DSA-/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/GaurangNauriyal/DSA-/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/GaurangNauriyal/DSA-/tree/master/0227-basic-calculator-ii) |
+| [0231-power-of-two](https://github.com/GaurangNauriyal/DSA-/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/GaurangNauriyal/DSA-/tree/master/0326-power-of-three) |
@@ -194,6 +195,7 @@
 | [0203-remove-linked-list-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/GaurangNauriyal/DSA-/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/GaurangNauriyal/DSA-/tree/master/0224-basic-calculator) |
+| [0231-power-of-two](https://github.com/GaurangNauriyal/DSA-/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/GaurangNauriyal/DSA-/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/GaurangNauriyal/DSA-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/GaurangNauriyal/DSA-/tree/master/0342-power-of-four) |
@@ -543,6 +545,7 @@
 | [0067-add-binary](https://github.com/GaurangNauriyal/DSA-/tree/master/0067-add-binary) |
 | [0090-subsets-ii](https://github.com/GaurangNauriyal/DSA-/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/GaurangNauriyal/DSA-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/GaurangNauriyal/DSA-/tree/master/0342-power-of-four) |
