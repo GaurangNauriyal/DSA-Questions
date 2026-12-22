@@ -165,6 +165,7 @@
 | [2341-maximum-number-of-pairs-in-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/GaurangNauriyal/DSA-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/GaurangNauriyal/DSA-/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaurangNauriyal/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -244,6 +245,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/GaurangNauriyal/DSA-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2315-count-asterisks](https://github.com/GaurangNauriyal/DSA-/tree/master/2315-count-asterisks) |
 | [3498-reverse-degree-of-a-string](https://github.com/GaurangNauriyal/DSA-/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaurangNauriyal/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/GaurangNauriyal/DSA-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -371,6 +373,7 @@
 | [0179-largest-number](https://github.com/GaurangNauriyal/DSA-/tree/master/0179-largest-number) |
 | [0678-valid-parenthesis-string](https://github.com/GaurangNauriyal/DSA-/tree/master/0678-valid-parenthesis-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaurangNauriyal/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -402,6 +405,7 @@
 | [1471-the-k-strongest-values-in-an-array](https://github.com/GaurangNauriyal/DSA-/tree/master/1471-the-k-strongest-values-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaurangNauriyal/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -594,6 +598,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/GaurangNauriyal/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/1748-sum-of-unique-elements) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2341-maximum-number-of-pairs-in-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/GaurangNauriyal/DSA-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
