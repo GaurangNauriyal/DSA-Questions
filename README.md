@@ -349,6 +349,7 @@
 | [0224-basic-calculator](https://github.com/GaurangNauriyal/DSA-/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/GaurangNauriyal/DSA-/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/GaurangNauriyal/DSA-/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/GaurangNauriyal/DSA-/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/GaurangNauriyal/DSA-/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/GaurangNauriyal/DSA-/tree/master/0445-add-two-numbers-ii) |
 | [0678-valid-parenthesis-string](https://github.com/GaurangNauriyal/DSA-/tree/master/0678-valid-parenthesis-string) |
@@ -630,6 +631,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/GaurangNauriyal/DSA-/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/GaurangNauriyal/DSA-/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/GaurangNauriyal/DSA-/tree/master/0232-implement-queue-using-stacks) |
 | [1352-product-of-the-last-k-numbers](https://github.com/GaurangNauriyal/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
@@ -639,6 +641,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/GaurangNauriyal/DSA-/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/GaurangNauriyal/DSA-/tree/master/0232-implement-queue-using-stacks) |
 ## Binary Indexed Tree
 |  |
 | ------- |
