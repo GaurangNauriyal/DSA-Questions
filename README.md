@@ -73,6 +73,7 @@
 | [3842-toggle-light-bulbs](https://github.com/GaurangNauriyal/DSA-/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/GaurangNauriyal/DSA-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3912-valid-elements-in-an-array](https://github.com/GaurangNauriyal/DSA-/tree/master/3912-valid-elements-in-an-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GaurangNauriyal/DSA-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -629,6 +630,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/GaurangNauriyal/DSA-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/GaurangNauriyal/DSA-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/GaurangNauriyal/DSA-/tree/master/3364-minimum-positive-sum-subarray) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GaurangNauriyal/DSA-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bucket Sort
 |  |
 | ------- |
