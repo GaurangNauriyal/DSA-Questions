@@ -169,6 +169,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/GaurangNauriyal/DSA-/tree/master/0451-sort-characters-by-frequency) |
 | [0888-fair-candy-swap](https://github.com/GaurangNauriyal/DSA-/tree/master/0888-fair-candy-swap) |
 | [1748-sum-of-unique-elements](https://github.com/GaurangNauriyal/DSA-/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/GaurangNauriyal/DSA-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/GaurangNauriyal/DSA-/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -251,6 +252,7 @@
 | [0678-valid-parenthesis-string](https://github.com/GaurangNauriyal/DSA-/tree/master/0678-valid-parenthesis-string) |
 | [0796-rotate-string](https://github.com/GaurangNauriyal/DSA-/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/GaurangNauriyal/DSA-/tree/master/1021-remove-outermost-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/GaurangNauriyal/DSA-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/GaurangNauriyal/DSA-/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/GaurangNauriyal/DSA-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/GaurangNauriyal/DSA-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
